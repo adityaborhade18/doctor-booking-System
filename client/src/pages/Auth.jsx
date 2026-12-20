@@ -10,6 +10,7 @@ export default function Auth({ mode }) {
   const { login, register } = useAuth();
   const navigate = useNavigate();
   const change = e => setForm({ ...form, [e.target.name]: e.target.value });
+
   async function submit(e) {
     e.preventDefault(); setError(""); setBusy(true);
     try {
@@ -18,6 +19,7 @@ export default function Auth({ mode }) {
     } catch (err) { setError(err.response?.data?.message || "Something went wrong"); }
     finally { setBusy(false); }
   }
+
   return <main className="max-w-md mx-auto p-6"><form onSubmit={submit} className="bg-white border rounded-2xl p-6 shadow-sm space-y-4">
     <h1 className="text-2xl font-bold">{isRegister ? "Create your account" : "Welcome back"}</h1>
     {error && <p className="text-red-600 text-sm">{error}</p>}
