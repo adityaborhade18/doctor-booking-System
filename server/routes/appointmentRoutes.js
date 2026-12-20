@@ -1,0 +1,10 @@
+import { Router } from "express";
+import { createAppointment, myAppointments, doctorAppointments, updateAppointmentStatus, cancelAppointment } from "../controllers/appointmentController.js";
+import { protect, authorize } from "../middleware/authMiddleware.js";
+const router = Router();
+router.post("/", protect, authorize("patient"), createAppointment);
+router.get("/my", protect, authorize("patient"), myAppointments);
+router.get("/doctor", protect, authorize("doctor"), doctorAppointments);
+router.patch("/:id/status", protect, authorize("doctor"), updateAppointmentStatus);
+router.patch("/:id/cancel", protect, authorize("patient"), cancelAppointment);
+export default router;

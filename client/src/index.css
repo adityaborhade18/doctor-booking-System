@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { margin: 0; font-family: Inter, ui-sans-serif, system-ui, sans-serif; background: #f8fafc; color: #172033; }
+input, select, textarea { width: 100%; border: 1px solid #cbd5e1; border-radius: .65rem; padding: .7rem .8rem; background: white; }
+button { cursor: pointer; }
