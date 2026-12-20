@@ -182,7 +182,7 @@ http://localhost:5173
 Screenshots of the application will be added here.
 
 ### Patient Dashboard
-_Add patient dashboard screenshot here._
+<img width="763" height="431" alt="Screenshot 2026-12-20 190237" src="https://github.com/user-attachments/assets/b0bdfc5f-2503-4638-8f08-53bc5c09e5a4" />
 
 ### Doctor Dashboard
 _Add doctor dashboard screenshot here._
