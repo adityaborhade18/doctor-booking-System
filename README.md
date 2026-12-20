@@ -185,20 +185,13 @@ Screenshots of the application will be added here.
 <img width="763" height="431" alt="Screenshot 2026-12-20 190237" src="https://github.com/user-attachments/assets/b0bdfc5f-2503-4638-8f08-53bc5c09e5a4" />
 
 ### Doctor Dashboard
-_Add doctor dashboard screenshot here._
+<img width="685" height="353" alt="Screenshot 2026-12-20 190323" src="https://github.com/user-attachments/assets/cd47dbf5-0ade-46a4-b3f8-523d743713dd" />
 
 ### Admin Dashboard
-_Add admin dashboard screenshot here._
+<img width="656" height="209" alt="Screenshot 2026-12-20 190357" src="https://github.com/user-attachments/assets/55fd0aa5-4d36-4d31-bc13-66ab9c33cfe2" />
 
-### Doctor Availability Management
-_Add weekly availability configuration screenshot here._
 
-### Appointment Booking
-_Add appointment booking screenshot here._
 
-### Demonstration Video
-
-_Add a link to the project demonstration video here._
 
 ## 8. AI Development Experience – Code0
 
